@@ -1,0 +1,13 @@
+# Datasets
+*.csv
+# Trained models
+*.joblib
+*.pkl
+# Virtual environments
+venv/
+.venv/
+# Cache and local files
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.DS_Store
