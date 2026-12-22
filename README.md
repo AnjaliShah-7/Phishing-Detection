@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+# Phishing-Detection
+>>>>>>> origin/main
 # URL-Based Phishing Website Detection
 
 This project uses Machine Learning to check whether a URL looks legitimate or potentially malicious.
